@@ -5,8 +5,8 @@ A web application designed to efficiently split and manage PDF files entirely wi
 > **Note:** This project is generated with Google Antigravity, built completely under the instructions and precise directions provided by Jdalvarezpd.
 
 ## Live Version
-You can find this and all our other active tools published and working here:  
-🌍 **[Tool Ninja Hub](http://toolninjahub.com/)**
+You can find this and all our other active tools published and working here: 
+ **[Tool Ninja Hub](http://toolninjahub.com/)**
 
 ## Tech Stack
 - React
